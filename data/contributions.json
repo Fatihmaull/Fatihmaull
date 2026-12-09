@@ -1,6 +1,6 @@
 {
   "user": "Fatihmaull",
-  "fetched_at": "2026-12-08T18:36:40+00:00",
+  "fetched_at": "2026-12-09T21:10:18+00:00",
   "total": 3690,
   "total_source": "header",
   "summed_total": 3690,
@@ -2063,7 +2063,11 @@
         "count": 16,
         "level": 1
       },
-      null,
+      {
+        "date": "2026-12-09",
+        "count": 0,
+        "level": 0
+      },
       null,
       null,
       null
