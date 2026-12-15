@@ -1,10 +1,10 @@
 {
   "user": "Fatihmaull",
-  "fetched_at": "2026-12-13T21:45:11+00:00",
-  "total": 3709,
+  "fetched_at": "2026-12-15T01:56:03+00:00",
+  "total": 3725,
   "total_source": "header",
-  "summed_total": 3709,
-  "current_streak": 4,
+  "summed_total": 3725,
+  "current_streak": 5,
   "longest_streak": 34,
   "best_day": {
     "date": "2026-10-09",
@@ -65,7 +65,7 @@
     },
     {
       "month": "2026-12",
-      "count": 85
+      "count": 101
     }
   ],
   "months": [
@@ -2053,8 +2053,16 @@
         "count": 5,
         "level": 1
       },
-      null,
-      null,
+      {
+        "date": "2026-12-14",
+        "count": 16,
+        "level": 1
+      },
+      {
+        "date": "2026-12-15",
+        "count": 0,
+        "level": 0
+      },
       null,
       null,
       null,
