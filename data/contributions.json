@@ -1,10 +1,10 @@
 {
   "user": "Fatihmaull",
-  "fetched_at": "2026-12-19T12:19:14+00:00",
-  "total": 3758,
+  "fetched_at": "2026-12-20T12:26:31+00:00",
+  "total": 3763,
   "total_source": "header",
   "summed_total": 3758,
-  "current_streak": 9,
+  "current_streak": 10,
   "longest_streak": 34,
   "best_day": {
     "date": "2026-10-09",
@@ -17,7 +17,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "count": 17
+      "count": 12
     },
     {
       "month": "2026-01",
@@ -65,13 +65,13 @@
     },
     {
       "month": "2026-12",
-      "count": 133
+      "count": 138
     }
   ],
   "months": [
     {
       "label": "Dec",
-      "colspan": 3
+      "colspan": 2
     },
     {
       "label": "Jan",
@@ -119,47 +119,10 @@
     },
     {
       "label": "Dec",
-      "colspan": 2
+      "colspan": 3
     }
   ],
   "weeks": [
-    [
-      {
-        "date": "2025-12-14",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-15",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-16",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-17",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-18",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-12-19",
-        "count": 3,
-        "level": 1
-      },
-      {
-        "date": "2025-12-20",
-        "count": 1,
-        "level": 1
-      }
-    ],
     [
       {
         "date": "2025-12-21",
@@ -2080,9 +2043,22 @@
       },
       {
         "date": "2026-12-19",
+        "count": 5,
+        "level": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-12-20",
         "count": 0,
         "level": 0
-      }
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ]
 }
